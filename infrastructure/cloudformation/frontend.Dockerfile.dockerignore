@@ -1,0 +1,7 @@
+# Used when building frontend.Dockerfile from the repo root (Docker BuildKit).
+# Send only the 4 frontend files to Docker - nothing else.
+**
+!frontend/index.html
+!frontend/app.js
+!frontend/style.css
+!frontend/quiz-logic.js
